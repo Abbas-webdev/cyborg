@@ -1,0 +1,16 @@
+
+
+menu li a{
+color: inherit;
+text-decoration: none;
+}
+
+.bgboz{background-color: #1f2122;}
+
+.container1{
+    display: flex;
+}
+.container1 .container{
+    padding: 30px;
+    border-radius: 20px;
+}
